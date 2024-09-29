@@ -1,5 +1,5 @@
 # Диаграмма архитектуры
-
+## Также приложена документация swagger в файле openapi.yml 
 Фронтенд на React и Redux, бэкенд на Java Spring, база данных PostgreSQL, управление пользователями, задачами и проектами.
 
 ![image](https://github.com/user-attachments/assets/0cd19a5a-a102-4b3c-a637-f41e87c28258)
